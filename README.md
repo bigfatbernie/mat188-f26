@@ -1,4 +1,4 @@
-== Optical Character Recognition (OCR) with Eigenvectors
+# Optical Character Recognition (OCR) with Eigenvectors
 
 To run this activity, go to https://utoronto.syzygy.ca/ and upload:
 * OCR.iynb
